@@ -18,9 +18,9 @@
 #include <string.h>
 
 #include "c-flags.h"
-#include "ullm/llama2.h"
-#include "util/log.h"
-#include "util/macros.h"
+#include "../ullm/llama2.h"
+#include "../util/log.h"
+#include "../util/macros.h"
 
 #define ULLM_LOG_TAG "ullm"
 

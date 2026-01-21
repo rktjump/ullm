@@ -27,9 +27,9 @@
 
 #include <stdint.h>
 
-#include "sys/file.h"
-#include "ullm/llama2-internal.h"
-#include "util/status.h"
+#include "../sys/file.h"
+#include "llama2-internal.h"
+#include "../util/status.h"
 
 // The public API for inference for Llama-2 Transformer model.
 

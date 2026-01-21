@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-#include "util/status.h"
+#include "status.h"
 
 const char *UllmStatusToString(UllmStatus status) {
   switch (status) {

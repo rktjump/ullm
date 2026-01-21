@@ -34,10 +34,10 @@
 #define ULLM_ALTIVEC_ENABLED
 #endif
 
-#include "sys/memory.h"
-#include "sys/time.h"
-#include "ullm/llama2.h"
-#include "util/log.h"
+#include "../sys/memory.h"
+#include "../sys/time.h"
+#include "llama2.h"
+#include "../util/log.h"
 
 #define ULLM_LOG_TAG "ullm.llama2"
 

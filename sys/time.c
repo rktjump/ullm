@@ -14,11 +14,16 @@
  * limitations under the License.
  */
 
-#include "sys/time.h"
+#ifdef __linux__
+#define _POSIX_C_SOURCE 200809L
+#endif
 
-#ifdef __APPLE__
+#include "time.h"
+#include <stdint.h>
+
+#if defined(__APPLE__)
 #include <mach/mach_time.h>
-#else
+#elif defined(__linux__)
 #include <time.h>
 #endif
 

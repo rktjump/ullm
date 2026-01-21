@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-#include "sys/memory.h"
+#include "memory.h"
 
 #include <stdlib.h>
 
-#include "util/log.h"
+#include "../util/log.h"
 
 #define ULLM_LOG_TAG "ullm.sys.memory"
 

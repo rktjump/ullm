@@ -30,7 +30,6 @@ BIN := $(OUT)/$(BIN)
 OBJS := $(patsubst %.c, $(OUT)/%.o, $(SRCS))
 
 CFLAGS := \
-    -I . \
     -I out/c-flags/lib \
     -std=c99 \
     -Wall \
@@ -59,4 +58,4 @@ $(OUT)/%.o: %.c
 
 .PHONY:
 clean:
-	rm -rf $(OUT)
+	rm -rf $(BIN).elf $(OBJS) || true
