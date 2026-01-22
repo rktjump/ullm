@@ -22,9 +22,12 @@
 #include <stdint.h>
 
 #if defined(__APPLE__)
-#include <mach/mach_time.h>
+#  include <mach/mach_time.h>
+#elif defined(__NetBSD__)
+#  include <sys/time.h>
+#  include <time.h>
 #elif defined(__linux__)
-#include <time.h>
+#  include <time.h>
 #endif
 
 uint64_t UllmTimeNanos() {
